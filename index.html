@@ -84,20 +84,22 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 
 /* combos */
 .combos{background:var(--green);color:#fff}
-.combos .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:stretch}
 .combos .intro h2{color:#fff}
-.combos .intro p{margin-top:12px;color:#dbe9e3;max-width:34ch}
-.card{background:#fff;color:#141615;border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:14px;border-top:6px solid var(--goldbg)}
+.combos .intro p{margin-top:12px;color:#dbe9e3;max-width:46ch}
+.combos .group{font-size:clamp(22px,2.6vw,28px);color:#fff;margin:clamp(28px,4vw,44px) 0 16px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.combos .group span{font:500 15px Outfit,sans-serif;color:#dbe9e3}
+.combos .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,22px);align-items:stretch}
+.card{background:#fff;color:#141615;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:12px;border-top:6px solid var(--goldbg)}
 .card .who{font-weight:600;color:#0f4d3c}
-.price{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(48px,6vw,64px);line-height:1;white-space:nowrap}
-.price small{font:500 16px Outfit,sans-serif;color:#5b605d}
+.price{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(38px,4vw,50px);line-height:1;white-space:nowrap}
+.price small{font:500 15px Outfit,sans-serif;color:#5b605d}
+.card .worth{margin:-4px 0 0;font-size:14px;color:#5b605d}
 .card ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
 .card li{display:flex;gap:10px;align-items:center}
 .card li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--goldbg);flex:none}
 .card .btn{margin-top:auto;align-self:flex-start}
-.card .poster{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block}
-@media(max-width:900px){.combos .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.combos .intro{grid-column:1/-1}}
-@media(max-width:600px){.combos .wrap{grid-template-columns:1fr}}
+@media(max-width:1000px){.combos .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.combos .grid{grid-template-columns:1fr}}
 
 /* services */
 .svc .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
@@ -224,21 +226,70 @@ footer a{color:#f1d58e}
   <div class="wrap">
     <div class="intro">
       <h2>Combo offers</h2>
-      <p>Two value packs to try us out. Mention the combo when you book.</p>
+      <p>Grand opening special prices. Mention the combo when you book.</p>
     </div>
-    <article class="card">
-      <span class="who">For men · Grooming Essentials</span>
-      <img class="poster" src="img/grooming-499.jpg" alt="Page 9 Grooming Essentials at flat ₹499: haircut, beard oil massage, D-Tan and head wash" loading="lazy">
-      <div class="price">₹499 <small>flat</small></div>
-      <ul><li>Haircut</li><li>Beard oil massage</li><li>D-Tan</li><li>Head wash</li></ul>
-      <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209%2C%20I%20want%20to%20book%20the%20%E2%82%B9499%20Grooming%20Essentials%20(haircut%2C%20beard%20oil%20massage%2C%20D-Tan%2C%20head%20wash).">Book ₹499 offer</a>
-    </article>
-    <article class="card">
-      <span class="who">For ladies</span>
-      <div class="price">₹650 <small>combo</small></div>
-      <ul><li>Eyebrows</li><li>Clean up</li><li>Hair wash</li><li>Hand wax</li></ul>
-      <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209%2C%20I%20want%20to%20book%20the%20%E2%82%B9650%20ladies%20combo%20(eyebrows%2C%20clean%20up%2C%20hair%20wash%2C%20hand%20wax).">Book ₹650 combo</a>
-    </article>
+    <h3 class="group">Men's combos <span>1st floor</span></h3>
+    <div class="grid">
+      <article class="card">
+        <span class="who">Men's combo</span>
+        <div class="price">₹449 <small>only</small></div>
+        <p class="worth"><s>₹750</s> worth of services</p>
+        <ul><li>Hair cut</li><li>Beard</li><li>Hair wash</li><li>Face scrub</li></ul>
+        <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209,%20I%20want%20to%20book%20the%20%E2%82%B9449%20men%27s%20combo%20(hair%20cut,%20beard,%20hair%20wash,%20face%20scrub).">Book ₹449</a>
+      </article>
+      <article class="card">
+        <span class="who">Men's combo</span>
+        <div class="price">₹499 <small>only</small></div>
+        <p class="worth"><s>₹799</s> worth of services</p>
+        <ul><li>Hair cut</li><li>Beard</li><li>D-Tan</li><li>Oil massage</li></ul>
+        <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209,%20I%20want%20to%20book%20the%20%E2%82%B9499%20men%27s%20combo%20(hair%20cut,%20beard,%20D-Tan,%20oil%20massage).">Book ₹499</a>
+      </article>
+      <article class="card">
+        <span class="who">Men's combo</span>
+        <div class="price">₹999 <small>only</small></div>
+        <p class="worth"><s>₹1,399</s> worth of services</p>
+        <ul><li>Hair cut</li><li>Beard</li><li>Pedicure</li><li>Clean up</li></ul>
+        <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209,%20I%20want%20to%20book%20the%20%E2%82%B9999%20men%27s%20combo%20(hair%20cut,%20beard,%20pedicure,%20clean%20up).">Book ₹999</a>
+      </article>
+      <article class="card">
+        <span class="who">Men's combo</span>
+        <div class="price">₹1,299 <small>only</small></div>
+        <p class="worth"><s>₹1,999</s> worth of services</p>
+        <ul><li>Hair cut</li><li>Beard</li><li>Hair spa</li><li>Fruit facial</li></ul>
+        <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209,%20I%20want%20to%20book%20the%20%E2%82%B91,299%20men%27s%20combo%20(hair%20cut,%20beard,%20hair%20spa,%20fruit%20facial).">Book ₹1,299</a>
+      </article>
+    </div>
+    <h3 class="group">Women's combos <span>2nd floor</span></h3>
+    <div class="grid">
+      <article class="card">
+        <span class="who">Package 1</span>
+        <div class="price">₹650 <small>only</small></div>
+        <p class="worth"><s>₹950</s> worth of services</p>
+        <ul><li>Eyebrows</li><li>Clean up</li><li>Hair wash</li><li>Hand wax (half or full arm)</li></ul>
+        <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209,%20I%20want%20to%20book%20ladies%20Package%201%20at%20%E2%82%B9650%20(eyebrows,%20clean%20up,%20hair%20wash,%20hand%20wax%20(half%20or%20full%20arm)).">Book ₹650</a>
+      </article>
+      <article class="card">
+        <span class="who">Package 2</span>
+        <div class="price">₹999 <small>only</small></div>
+        <p class="worth"><s>₹1,400</s> worth of services</p>
+        <ul><li>Eyebrows (express)</li><li>Clean up</li><li>Basic hair cut</li><li>D-Tan</li></ul>
+        <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209,%20I%20want%20to%20book%20ladies%20Package%202%20at%20%E2%82%B9999%20(eyebrows%20(express),%20clean%20up,%20basic%20hair%20cut,%20D-Tan).">Book ₹999</a>
+      </article>
+      <article class="card">
+        <span class="who">Package 3</span>
+        <div class="price">₹1,749 <small>only</small></div>
+        <p class="worth"><s>₹2,300</s> worth of services</p>
+        <ul><li>Eyebrows</li><li>D-Tan</li><li>Fruit facial</li><li>Chocolate wax – hands</li><li>Chocolate wax – half legs</li></ul>
+        <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209,%20I%20want%20to%20book%20ladies%20Package%203%20at%20%E2%82%B91,749%20(eyebrows,%20D-Tan,%20fruit%20facial,%20chocolate%20wax%20%E2%80%93%20hands,%20chocolate%20wax%20%E2%80%93%20half%20legs).">Book ₹1,749</a>
+      </article>
+      <article class="card">
+        <span class="who">Package 4</span>
+        <div class="price">₹2,199 <small>only</small></div>
+        <p class="worth"><s>₹3,500</s> worth of services</p>
+        <ul><li>Eyebrows</li><li>D-Tan</li><li>Advance facial</li><li>Chocolate wax – hands</li><li>Chocolate wax – half legs</li><li>Pedicure</li></ul>
+        <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209,%20I%20want%20to%20book%20ladies%20Package%204%20at%20%E2%82%B92,199%20(eyebrows,%20D-Tan,%20advance%20facial,%20chocolate%20wax%20%E2%80%93%20hands,%20chocolate%20wax%20%E2%80%93%20half%20legs,%20pedicure).">Book ₹2,199</a>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -384,8 +435,8 @@ document.getElementById('next').addEventListener('click', () => step(1));
 strip.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
 
 const menu = {
-  "Men's (1st floor)": ['₹499 Grooming Essentials: haircut, beard oil massage, D-Tan, head wash','Hair cut','Beard trim / styling','Hair colour','Facial','Head massage'],
-  "Ladies (2nd floor)": ['₹650 combo: eyebrows, clean up, hair wash, hand wax','Hair cut','Facial / clean up','Bridal makeup','Nail art','Mehandi','Manicure & pedicure','Waxing / threading','Hair spa','Spa / steam bath'],
+  "Men's (1st floor)": ['₹449 combo: hair cut, beard, hair wash, face scrub','₹499 combo: hair cut, beard, D-Tan, oil massage','₹999 combo: hair cut, beard, pedicure, clean up','₹1,299 combo: hair cut, beard, hair spa, fruit facial','Hair cut','Beard trim / styling','Hair colour','Facial','Head massage'],
+  "Ladies (2nd floor)": ['Package 1 ₹650: eyebrows, clean up, hair wash, hand wax (half or full arm)','Package 2 ₹999: eyebrows (express), clean up, basic hair cut, D-Tan','Package 3 ₹1,749: eyebrows, D-Tan, fruit facial, chocolate wax – hands, chocolate wax – half legs','Package 4 ₹2,199: eyebrows, D-Tan, advance facial, chocolate wax – hands, chocolate wax – half legs, pedicure','Hair cut','Facial / clean up','Bridal makeup','Nail art','Mehandi','Manicure & pedicure','Waxing / threading','Hair spa','Spa / steam bath'],
   'Tattoo': ['Small tattoo','Custom tattoo design','Tattoo consultation']
 };
 const seg = document.getElementById('seg');
