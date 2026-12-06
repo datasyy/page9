@@ -95,6 +95,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 .card li{display:flex;gap:10px;align-items:center}
 .card li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--goldbg);flex:none}
 .card .btn{margin-top:auto;align-self:flex-start}
+.card .poster{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;display:block}
 @media(max-width:900px){.combos .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.combos .intro{grid-column:1/-1}}
 @media(max-width:600px){.combos .wrap{grid-template-columns:1fr}}
 
@@ -226,10 +227,11 @@ footer a{color:#f1d58e}
       <p>Two value packs to try us out. Mention the combo when you book.</p>
     </div>
     <article class="card">
-      <span class="who">For men</span>
-      <div class="price">₹349 <small>combo</small></div>
-      <ul><li>Hair cut</li><li>Beard</li><li>Hair wash</li><li>Face scrub</li></ul>
-      <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209%2C%20I%20want%20to%20book%20the%20%E2%82%B9349%20men%27s%20combo%20(hair%20cut%2C%20beard%2C%20hair%20wash%2C%20face%20scrub).">Book ₹349 combo</a>
+      <span class="who">For men · Grooming Essentials</span>
+      <img class="poster" src="img/grooming-499.jpg" alt="Page 9 Grooming Essentials at flat ₹499: haircut, beard oil massage, D-Tan and head wash" loading="lazy">
+      <div class="price">₹499 <small>flat</small></div>
+      <ul><li>Haircut</li><li>Beard oil massage</li><li>D-Tan</li><li>Head wash</li></ul>
+      <a class="btn wa" href="https://wa.me/919133888906?text=Hi%20Page%209%2C%20I%20want%20to%20book%20the%20%E2%82%B9499%20Grooming%20Essentials%20(haircut%2C%20beard%20oil%20massage%2C%20D-Tan%2C%20head%20wash).">Book ₹499 offer</a>
     </article>
     <article class="card">
       <span class="who">For ladies</span>
@@ -382,7 +384,7 @@ document.getElementById('next').addEventListener('click', () => step(1));
 strip.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
 
 const menu = {
-  "Men's (1st floor)": ['₹349 combo: hair cut, beard, hair wash, face scrub','Hair cut','Beard trim / styling','Hair colour','Facial','Head massage'],
+  "Men's (1st floor)": ['₹499 Grooming Essentials: haircut, beard oil massage, D-Tan, head wash','Hair cut','Beard trim / styling','Hair colour','Facial','Head massage'],
   "Ladies (2nd floor)": ['₹650 combo: eyebrows, clean up, hair wash, hand wax','Hair cut','Facial / clean up','Bridal makeup','Nail art','Mehandi','Manicure & pedicure','Waxing / threading','Hair spa','Spa / steam bath'],
   'Tattoo': ['Small tattoo','Custom tattoo design','Tattoo consultation']
 };
